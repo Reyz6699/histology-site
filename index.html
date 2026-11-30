@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Гистология — все вопросы</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: #f1f1f1;
+    color: #222;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 600px;
+    margin: 50px auto 40px auto;
+    padding: 0 16px;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+  }
+
+  .card {
+    display: block;
+    background: #fff;
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+    text-align: left;
+    text-decoration: none;
+    color: #222;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+
+  a.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  }
+
+  .card .title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .card .open {
+    font-size: 14px;
+    color: #4183c4;
+  }
+
+  .card.locked {
+    opacity: 0.75;
+    cursor: default;
+  }
+
+  .card.locked .open {
+    color: #999;
+  }
+
+  .bot-hint {
+    margin-top: 30px;
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+  }
+
+  .topic-notice {
+    display: none;
+    background: #fff;
+    border-left: 4px solid #e6a817;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #444;
+    text-align: left;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HEADER SECTION -->
+  <h1>Гистология, цитология и эмбриология</h1>
+  <p class="subtitle">Все файлы в адаптивном HTML-формате</p>
+  <!-- END HEADER SECTION -->
+
+  <!-- MAIN SECTION -->
+  <a class="card" href="m1_t1.html">
+    <div class="title">Вопросы 1–10</div>
+    <div class="open">Открыть HTML-конспект →</div>
+  </a>
+
+  <a class="card" href="m1_t2.html">
+    <div class="title">Вопросы 11–20</div>
+    <div class="open">Открыть HTML-конспект →</div>
+  </a>
+
+  <div class="card locked">
+    <div class="title">Вопросы 21–30</div>
+    <div class="open">🔒 Платная тема — открывается в боте</div>
+  </div>
+
+  <div class="card locked">
+    <div class="title">Вопросы 31–40</div>
+    <div class="open">🔒 Платная тема — открывается в боте</div>
+  </div>
+
+  <div class="card locked">
+    <div class="title">Вопросы 41–50</div>
+    <div class="open">🔒 Платная тема — открывается в боте</div>
+  </div>
+
+  <div class="card locked">
+    <div class="title">Вопросы 51–60</div>
+    <div class="open">🔒 Платная тема — открывается в боте</div>
+  </div>
+
+  <p class="bot-hint">
+    Страницы автоматически подстраиваются под ширину экрана.<br>
+    Внутри каждого файла есть навигация по страницам и поиск по тексту.
+  </p>
+
+  <div class="topic-notice" id="topic-notice">
+    Этот сайт — только витрина. Материалы открываются в Telegram-боте.
+  </div>
+  <!-- END MAIN SECTION -->
+
+</div>
+
+<script>
+  // Если страницу открыли по ссылке из бота с ?topic=... — показываем подсказку
+  if (new URLSearchParams(window.location.search).get("topic")) {
+    document.getElementById("topic-notice").style.display = "block";
+  }
+</script>
+</body>
+</html>
